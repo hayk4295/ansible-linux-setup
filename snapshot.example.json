@@ -1,0 +1,5 @@
+{
+  "packages": ["ca-certificates", "unrelated-package"],
+  "services": {"lab-agent": {"enabled": false, "running": true}},
+  "directories": {"/var/lib/lab-agent": "0770"}
+}
